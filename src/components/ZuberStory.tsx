@@ -11,6 +11,27 @@ export default function ZuberStory() {
       }}
     >
 
+      {/* Giant ghost background text */}
+      <div
+        className="absolute inset-x-0 flex items-center justify-center pointer-events-none select-none"
+        style={{ top: "10%", zIndex: 1 }}
+      >
+        <span
+          style={{
+            fontFamily: "'Anton', sans-serif",
+            fontSize: "clamp(80px, 22vw, 320px)",
+            color: "#fff",
+            opacity: 0.04,
+            lineHeight: 1,
+            textTransform: "uppercase",
+            letterSpacing: "-0.02em",
+            whiteSpace: "nowrap",
+          }}
+        >
+          HİKAYEMİZ
+        </span>
+      </div>
+
       <div
         className="relative max-w-6xl mx-auto px-6 sm:px-10 py-24 sm:py-32 grid md:grid-cols-2 gap-12 md:gap-16 items-center"
         style={{ zIndex: 2 }}
@@ -40,31 +61,14 @@ export default function ZuberStory() {
         {/* Copy */}
         <div className="text-white">
           <div
+            className="inline-block px-3 py-1 rounded-full text-[11px] uppercase mb-5"
             style={{
-              display: "inline-block",
-              marginBottom: "0.75rem",
-              background: "rgba(0,0,0,0.55)",
-              backdropFilter: "blur(12px)",
-              WebkitBackdropFilter: "blur(12px)",
-              border: "1px solid rgba(255,255,255,0.1)",
-              borderRadius: "12px",
-              padding: "10px 22px",
-              boxShadow: "0 4px 24px rgba(0,0,0,0.4)",
+              border: "1px solid rgba(255,255,255,0.25)",
+              letterSpacing: "0.22em",
+              opacity: 0.85,
             }}
           >
-            <h3
-              style={{
-                fontFamily: "'Anton', sans-serif",
-                fontSize: "clamp(32px, 5vw, 64px)",
-                lineHeight: 1,
-                letterSpacing: "-0.01em",
-                textTransform: "uppercase",
-                margin: 0,
-                opacity: 0.85,
-              }}
-            >
-              Hikayemiz
-            </h3>
+            HİKAYEMİZ
           </div>
           <h2
             style={{
