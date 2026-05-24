@@ -39,19 +39,33 @@ export default function ZuberStory() {
 
         {/* Copy */}
         <div className="text-white">
-          <h3
+          <div
             style={{
-              fontFamily: "'Anton', sans-serif",
-              fontSize: "clamp(40px, 6vw, 80px)",
-              lineHeight: 1,
-              letterSpacing: "-0.01em",
-              textTransform: "uppercase",
-              marginBottom: "0.5rem",
-              opacity: 0.35,
+              display: "inline-block",
+              marginBottom: "0.75rem",
+              background: "rgba(0,0,0,0.55)",
+              backdropFilter: "blur(12px)",
+              WebkitBackdropFilter: "blur(12px)",
+              border: "1px solid rgba(255,255,255,0.1)",
+              borderRadius: "12px",
+              padding: "10px 22px",
+              boxShadow: "0 4px 24px rgba(0,0,0,0.4)",
             }}
           >
-            Hikayemiz
-          </h3>
+            <h3
+              style={{
+                fontFamily: "'Anton', sans-serif",
+                fontSize: "clamp(32px, 5vw, 64px)",
+                lineHeight: 1,
+                letterSpacing: "-0.01em",
+                textTransform: "uppercase",
+                margin: 0,
+                opacity: 0.85,
+              }}
+            >
+              Hikayemiz
+            </h3>
+          </div>
           <h2
             style={{
               fontFamily: "'Anton', sans-serif",
